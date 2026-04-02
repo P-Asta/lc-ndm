@@ -1,0 +1,9 @@
+{
+  "name": "NoDetectedMods",
+  "version_number": "0.0.2",
+  "website_url": "https://github.com/P-Asta/lc-ndm",
+  "description": "ndm (no detected mods)",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
